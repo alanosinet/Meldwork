@@ -27,10 +27,10 @@
   "dependencies": {
     "@agentclientprotocol/sdk": "0.23.0",
     "@streamparser/json": "0.0.22",
-    "zod": "4.4.3"
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "electron": "39.8.10",
+    "electron": "42.11.16",
     "electron-builder": "26.15.3"
   },
   "build": {
